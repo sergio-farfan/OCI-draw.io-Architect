@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : check overlaps
+#  File         : oci-drawio-architect/scripts/check_overlaps.py
+#  Description  : Validate a .drawio file: overlaps, containment, references, captions, crossings
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-07-03
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Validate a .drawio file: overlaps, containment, references, captions, crossings.
 
 Standalone CLI around ``drawio_builder.validate_file()``. Run it after

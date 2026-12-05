@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: parse terraform
+#  File         : oci-drawio-architect/tests/test_parse_terraform.py
+#  Description  : Unit tests for scripts/parse_terraform.py
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-12
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Unit tests for scripts/parse_terraform.py.
 
 Run with:

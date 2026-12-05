@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: builder layers
+#  File         : oci-drawio-architect/tests/test_builder_layers.py
+#  Description  : Builder tests for the v1.5.0 view primitives: layers, caption geometry, legend rows
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-19
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Builder tests for the v1.5.0 view primitives: layers, caption geometry, legend rows.
 
 Kept in its own module so the layer work and the v1.4.0 builder suite never

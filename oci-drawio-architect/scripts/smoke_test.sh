@@ -1,4 +1,16 @@
 #!/usr/bin/env bash
+# =============================================================================
+#  Title        : smoke test
+#  File         : oci-drawio-architect/scripts/smoke_test.sh
+#  Description  : End-to-end smoke test for the oci-drawio-architect plugin
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-12
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Bash
+# =============================================================================
 # ----------------------------------------------------------------------
 # smoke_test.sh - End-to-end smoke test for the oci-drawio-architect plugin
 #

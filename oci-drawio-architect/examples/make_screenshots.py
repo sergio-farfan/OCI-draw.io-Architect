@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : make screenshots
+#  File         : oci-drawio-architect/examples/make_screenshots.py
+#  Description  : Regenerate the README screenshots from the reference layout example
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-12
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Regenerate the README screenshots from the reference layout example.
 
 Renders examples/generate_reference_layout.py with the draw.io desktop CLI and

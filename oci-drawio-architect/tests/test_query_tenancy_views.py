@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: query tenancy views
+#  File         : oci-drawio-architect/tests/test_query_tenancy_views.py
+#  Description  : Live-tenancy reader tests for the v1.5.0 metadata, provenance and filter flags
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-19
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Live-tenancy reader tests for the v1.5.0 metadata, provenance and filter flags."""
 from __future__ import annotations
 

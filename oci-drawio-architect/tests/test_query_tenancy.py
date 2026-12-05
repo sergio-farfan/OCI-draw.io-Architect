@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: query tenancy
+#  File         : oci-drawio-architect/tests/test_query_tenancy.py
+#  Description  : Unit tests for scripts/query_tenancy.py (EXPERIMENTAL live-tenancy mode)
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-12
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Unit tests for scripts/query_tenancy.py (EXPERIMENTAL live-tenancy mode).
 
 Run with:

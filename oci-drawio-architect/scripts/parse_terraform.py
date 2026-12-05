@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : parse terraform
+#  File         : oci-drawio-architect/scripts/parse_terraform.py
+#  Description  : Normalise OCI Terraform into the architecture MODEL consumed by the diagram layout
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-12
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Normalise OCI Terraform into the architecture MODEL consumed by the diagram layout.
 
 Inputs (one of)

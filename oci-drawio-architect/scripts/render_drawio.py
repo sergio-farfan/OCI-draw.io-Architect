@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : render drawio
+#  File         : oci-drawio-architect/scripts/render_drawio.py
+#  Description  : Export a .drawio file to PNG/SVG/PDF with the draw.io desktop CLI
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-12
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Export a .drawio file to PNG/SVG/PDF with the draw.io desktop CLI.
 
 Thin wrapper around ``drawio_builder.render()``. Useful as a visual smoke

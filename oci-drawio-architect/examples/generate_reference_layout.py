@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : generate reference layout
+#  File         : oci-drawio-architect/examples/generate_reference_layout.py
+#  Description  : Reference layout: rebuilds the Spoke-VCN-D sample diagram from a model dict
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-12
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Reference layout: rebuilds the Spoke-VCN-D sample diagram from a model dict.
 
 This is the canonical example for the /drawio-architect workflow. The whole

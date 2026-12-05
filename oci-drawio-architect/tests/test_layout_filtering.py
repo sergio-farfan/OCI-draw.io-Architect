@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: layout filtering
+#  File         : oci-drawio-architect/tests/test_layout_filtering.py
+#  Description  : Layout tests for the v1.5.0 filter, participating mode and discovery provenance
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-19
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Layout tests for the v1.5.0 filter, participating mode and discovery provenance."""
 from __future__ import annotations
 

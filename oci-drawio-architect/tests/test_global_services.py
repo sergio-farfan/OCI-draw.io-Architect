@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: global services
+#  File         : oci-drawio-architect/tests/test_global_services.py
+#  Description  : Tests for the v1.5.0 three-valued service scope and the 'name' subnet-label mode
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-19
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Tests for the v1.5.0 three-valued service scope and the 'name' subnet-label mode."""
 from __future__ import annotations
 

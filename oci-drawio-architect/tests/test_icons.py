@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: icons
+#  File         : oci-drawio-architect/tests/test_icons.py
+#  Description  : Integrity tests for the bundled OCI icon set (stdlib only, Python 3.9+)
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-12
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """
 Integrity tests for the bundled OCI icon set (stdlib only, Python 3.9+).
 

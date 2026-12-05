@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: parse terraform views
+#  File         : oci-drawio-architect/tests/test_parse_terraform_views.py
+#  Description  : Parser tests for the v1.5.0 tags, caption metadata, discovery provenance and filter flags
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-19
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Parser tests for the v1.5.0 tags, caption metadata, discovery provenance and filter flags."""
 from __future__ import annotations
 

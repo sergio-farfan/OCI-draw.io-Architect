@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: layout label modes
+#  File         : oci-drawio-architect/tests/test_layout_label_modes.py
+#  Description  : Layout tests for the v1.5.0 label modes (C04) and the mode-aware caption box
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-19
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Layout tests for the v1.5.0 label modes (C04) and the mode-aware caption box."""
 from __future__ import annotations
 

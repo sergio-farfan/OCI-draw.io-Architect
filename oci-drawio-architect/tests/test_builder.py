@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: builder
+#  File         : oci-drawio-architect/tests/test_builder.py
+#  Description  : Unit tests for scripts/drawio_builder.py (v1.5.0)
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-12
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Unit tests for scripts/drawio_builder.py (v1.5.0).
 
 Run from the plugin root:

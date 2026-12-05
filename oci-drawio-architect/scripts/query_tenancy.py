@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : query tenancy
+#  File         : oci-drawio-architect/scripts/query_tenancy.py
+#  Description  : EXPERIMENTAL - build the diagram MODEL from a live OCI tenancy ("as-built" mode)
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-12
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """EXPERIMENTAL - build the diagram MODEL from a live OCI tenancy ("as-built" mode).
 
 Status

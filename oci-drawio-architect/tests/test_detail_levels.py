@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: detail levels
+#  File         : oci-drawio-architect/tests/test_detail_levels.py
+#  Description  : Layout tests for the v1.5.0 detail levels (C03) and the V4 gate/layer interaction
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-19
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Layout tests for the v1.5.0 detail levels (C03) and the V4 gate/layer interaction."""
 from __future__ import annotations
 

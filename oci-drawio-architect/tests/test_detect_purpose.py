@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: detect purpose
+#  File         : oci-drawio-architect/tests/test_detect_purpose.py
+#  Description  : Settings tests for the one persisted view choice (A4) and the command's Step 1 question
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-19
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Settings tests for the one persisted view choice (A4) and the command's Step 1 question."""
 from __future__ import annotations
 

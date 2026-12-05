@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : detect settings
+#  File         : oci-drawio-architect/scripts/detect_settings.py
+#  Description  : Auto-detect OCI diagram settings from Terraform configs, OCI config and OCI CLI
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-03-16
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Auto-detect OCI diagram settings from Terraform configs, OCI config and OCI CLI.
 
 Probe order and sources

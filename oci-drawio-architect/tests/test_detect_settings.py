@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: detect settings
+#  File         : oci-drawio-architect/tests/test_detect_settings.py
+#  Description  : Unit tests for scripts/detect_settings.py
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-12
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Unit tests for scripts/detect_settings.py.
 
 Run with:

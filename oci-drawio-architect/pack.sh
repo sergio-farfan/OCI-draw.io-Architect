@@ -1,4 +1,16 @@
 #!/usr/bin/env bash
+# =============================================================================
+#  Title        : pack
+#  File         : oci-drawio-architect/pack.sh
+#  Description  : Packages the oci-drawio-architect plugin as a reproducible .tar.gz archive
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-03-16
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Bash
+# =============================================================================
 # ----------------------------------------------------------------------
 # pack.sh - Package the oci-drawio-architect plugin for distribution
 #

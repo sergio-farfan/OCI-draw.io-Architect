@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: oci topology
+#  File         : oci-drawio-architect/tests/test_oci_topology.py
+#  Description  : Unit tests for scripts/oci_topology.py (classification, regional services, legacy...
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-17
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Unit tests for scripts/oci_topology.py (classification, regional services, legacy migration)."""
 import contextlib
 import copy

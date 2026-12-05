@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: view layers
+#  File         : oci-drawio-architect/tests/test_view_layers.py
+#  Description  : Layout tests for the v1.5.0 view layers (C05): the post-pass may not move a pixel
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-19
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Layout tests for the v1.5.0 view layers (C05): the post-pass may not move a pixel."""
 from __future__ import annotations
 

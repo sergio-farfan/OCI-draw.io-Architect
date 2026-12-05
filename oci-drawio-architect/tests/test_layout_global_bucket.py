@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: layout global bucket
+#  File         : oci-drawio-architect/tests/test_layout_global_bucket.py
+#  Description  : Layout tests for the v1.5.0 tenancy-scoped global-services bucket (C06)
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-19
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Layout tests for the v1.5.0 tenancy-scoped global-services bucket (C06)."""
 from __future__ import annotations
 

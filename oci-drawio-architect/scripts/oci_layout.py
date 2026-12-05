@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : oci layout
+#  File         : oci-drawio-architect/scripts/oci_layout.py
+#  Description  : Deterministic OCI diagram layout: normalized model dict -> .drawio
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-12
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Deterministic OCI diagram layout: normalized model dict -> .drawio.
 
 This is the layout recipe the /drawio-architect workflow uses so that every

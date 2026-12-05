@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: oci layout
+#  File         : oci-drawio-architect/tests/test_oci_layout.py
+#  Description  : Layout tests for scripts/oci_layout.py (v1.4.0 placement enrichments; the v1.5.0 view...
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-17
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Layout tests for scripts/oci_layout.py (v1.4.0 placement enrichments; the v1.5.0 view controls have their own modules)."""
 import contextlib
 import copy

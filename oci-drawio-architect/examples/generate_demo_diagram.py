@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : generate demo diagram
+#  File         : oci-drawio-architect/examples/generate_demo_diagram.py
+#  Description  : Demo / smoke test for oci-drawio-architect v1.5.0
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-07-03
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Demo / smoke test for oci-drawio-architect v1.5.0.
 
 Page 1 "Architecture": the layout recipe (oci_layout.build_diagram) on a two-VCN

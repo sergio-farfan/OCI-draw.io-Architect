@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : oci topology
+#  File         : oci-drawio-architect/scripts/oci_topology.py
+#  Description  : Topology-aware helpers for the OCI layout recipe (standard library only)
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-17
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Topology-aware helpers for the OCI layout recipe (standard library only).
 
 * ``classify_topology(model)`` - which of single_vcn / multi_vcn / vcn_with_drg /

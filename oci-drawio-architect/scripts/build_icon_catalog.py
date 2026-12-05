@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# =============================================================================
+#  Title        : build icon catalog
+#  File         : oci-drawio-architect/scripts/build_icon_catalog.py
+#  Description  : build_icon_catalog.py - regenerate references/icon-catalog.md from the bundled SVGs
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-12
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """
 build_icon_catalog.py - regenerate references/icon-catalog.md from the bundled SVGs.
 

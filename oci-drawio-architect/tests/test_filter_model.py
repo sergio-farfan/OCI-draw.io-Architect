@@ -1,3 +1,15 @@
+# =============================================================================
+#  Title        : Tests: filter model
+#  File         : oci-drawio-architect/tests/test_filter_model.py
+#  Description  : Tests for the v1.5.0 shared filter predicate, participating mode and dangling pruning
+#  Author       : Sergio Farfan <sergio.farfan@gmail.com>
+#  Version      : 1.5.0
+#  Created      : 2026-09-19
+#  Updated      : 2026-12-04
+#  License      : MIT (see LICENSE)
+#  Repository   : https://github.com/sergio-farfan/OCI-draw.io-Architect
+#  Runtime      : Python 3
+# =============================================================================
 """Tests for the v1.5.0 shared filter predicate, participating mode and dangling pruning."""
 from __future__ import annotations
 
