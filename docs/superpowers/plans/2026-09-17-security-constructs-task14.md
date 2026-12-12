@@ -18,7 +18,7 @@
 - Conventional-commit messages (`feat:`, `fix:`, `test:`, `docs:`, `chore:`); commit after each task; never touch `main` (work on `feature/v1.3.0-topology-aware-placement`).
 - Gates after every task: `python3 -m unittest discover -s oci-drawio-architect/tests` must pass and `python3 oci-drawio-architect/scripts/check_overlaps.py <file>` must exit 0 on every diagram the task produces.
 - Deterministic output: every cell of the recipe gets a `key=` id derived from the model address; no randomness, no dict-order dependence on Python < 3.7 semantics.
-- All paths in commands are relative to the repository root `/Users/sergio.farfan/projects/git/oci-drawio/OCI-Diagrams`; run commands from there.
+- All paths in commands are relative to the repository root; run commands from there.
 - Message texts quoted in this plan (validator errors, warnings, labels, tooltips) are contractual: tests assert on them.
 - **Ordering and anchors:** Tasks 14 and 15 run after Tasks 1-13 of `docs/superpowers/plans/2026-09-17-topology-aware-placement.md` are committed. The `file:line` hints in the `Files:` blocks were taken from the tree at commit `fde3830` (Task 1 committed, Task 2 not) and will have shifted; **locate every anchor by the quoted content**, never by line number. Every "insert after / replace" instruction quotes the exact text to find.
 

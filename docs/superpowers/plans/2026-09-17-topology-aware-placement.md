@@ -18,7 +18,7 @@
 - Conventional-commit messages (`feat:`, `fix:`, `test:`, `docs:`, `chore:`); commit after each task; never touch `main` (work on `feature/v1.3.0-topology-aware-placement`).
 - Gates after every task: `python3 -m unittest discover -s oci-drawio-architect/tests` must pass and `python3 oci-drawio-architect/scripts/check_overlaps.py <file>` must exit 0 on every diagram the task produces.
 - Deterministic output: every cell of the recipe gets a `key=` id derived from the model address; no randomness, no dict-order dependence on Python < 3.7 semantics.
-- All paths in commands are relative to the repository root `/Users/sergio.farfan/projects/git/oci-drawio/OCI-Diagrams`; run commands from there.
+- All paths in commands are relative to the repository root; run commands from there.
 - Message texts quoted in this plan (validator errors, warnings, labels) are contractual: tests assert on them.
 
 ---
@@ -2755,7 +2755,7 @@ git commit -m "feat(tenancy): schema-2 model output and LPG peer references"
 ### Task 11: Reference layout, demo diagram, `OCI_Architecture.drawio` and screenshots
 
 **Files:**
-- Modify: `oci-drawio-architect/examples/generate_reference_layout.py:1-101`, `oci-drawio-architect/examples/generate_demo_diagram.py:1-164`, `oci-drawio-architect/examples/make_screenshots.py:8, 95-101`, `oci-drawio-architect/scripts/drawio_builder.py` (new method `append_pages` after `use_page`, line ~1343), `OCI_Architecture.drawio` (regenerated), `screenshots/diagram-overview.png`, `screenshots/diagram-detail.png`, `Screens/1.png`, `Screens/2.png` (regenerated - draw.io desktop is installed at /Users/sergio.farfan/Applications/draw.io.app and `find_drawio_binary()` resolves it)
+- Modify: `oci-drawio-architect/examples/generate_reference_layout.py:1-101`, `oci-drawio-architect/examples/generate_demo_diagram.py:1-164`, `oci-drawio-architect/examples/make_screenshots.py:8, 95-101`, `oci-drawio-architect/scripts/drawio_builder.py` (new method `append_pages` after `use_page`, line ~1343), `OCI_Architecture.drawio` (regenerated), `screenshots/diagram-overview.png`, `screenshots/diagram-detail.png`, `Screens/1.png`, `Screens/2.png` (regenerated - draw.io desktop is installed at ~/Applications/draw.io.app and `find_drawio_binary()` resolves it)
 - Test: `oci-drawio-architect/tests/test_builder.py` (class `TestHelpers`, new `test_append_pages`), `oci-drawio-architect/tests/test_oci_layout.py` (new class `ExamplesTests`)
 
 **Interfaces:**
@@ -3023,7 +3023,7 @@ and update the docstring line to `screenshots/diagram-detail.png     data subnet
 - [x] **Step 7: Run the tests, regenerate the reference file and the screenshots**
 
 Run: `python3 -m unittest discover -s oci-drawio-architect/tests 2>&1 | tail -3 && python3 oci-drawio-architect/examples/generate_reference_layout.py OCI_Architecture.drawio && python3 oci-drawio-architect/scripts/check_overlaps.py OCI_Architecture.drawio && python3 oci-drawio-architect/examples/generate_demo_diagram.py /tmp/demo13.drawio && python3 oci-drawio-architect/scripts/check_overlaps.py /tmp/demo13.drawio && python3 oci-drawio-architect/examples/make_screenshots.py; echo "screenshots exit $?"`
-Expected: suite `OK`; both gates `OK` with no `WARNING: legacy model` lines; `make_screenshots.py` exits 0 and prints the four rewritten PNG paths with their pixel sizes (`screenshots/diagram-overview.png`, `screenshots/diagram-detail.png`, `Screens/1.png`, `Screens/2.png`); `git status --short` must list all four as modified. A `draw.io desktop not found` exit 3 is a failure of this step (the binary is in ~/Applications; set `DRAWIO_BIN=/Users/sergio.farfan/Applications/draw.io.app/Contents/MacOS/draw.io` if discovery changes).
+Expected: suite `OK`; both gates `OK` with no `WARNING: legacy model` lines; `make_screenshots.py` exits 0 and prints the four rewritten PNG paths with their pixel sizes (`screenshots/diagram-overview.png`, `screenshots/diagram-detail.png`, `Screens/1.png`, `Screens/2.png`); `git status --short` must list all four as modified. A `draw.io desktop not found` exit 3 is a failure of this step (the binary is in ~/Applications; set `DRAWIO_BIN=$HOME/Applications/draw.io.app/Contents/MacOS/draw.io` if discovery changes).
 
 - [x] **Step 8: Commit**
 
