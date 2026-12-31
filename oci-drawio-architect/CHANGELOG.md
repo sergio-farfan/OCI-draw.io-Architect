@@ -3,6 +3,11 @@
 All notable changes to the oci-drawio-architect plugin are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+- The reference sample uses round example addresses and sizes; the layout is the same.
+
 ## [1.5.0] - 2026-09-19
 
 View and detail controls: one discovered topology, several readable views. Captions become a rendered field list, the diagram can be emitted onto real draw.io layers, four detail levels and six purpose presets compose the whole view, one filter predicate is shared by the parser, the live-tenancy reader and the layout CLI, and IAM / Policies / Audit / Public DNS can go into a tenancy-scoped bucket. Schema stays 2 - every new key is optional and a 1.4.x model renders with identical geometry; only the caption text of a **parsed** model changes, and one key brings the old caption back. Design: `docs/superpowers/specs/2026-09-19-v1.5.0-view-and-detail-controls-design.md`.

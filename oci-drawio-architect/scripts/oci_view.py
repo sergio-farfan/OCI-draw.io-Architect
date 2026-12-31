@@ -498,7 +498,7 @@ def _occurs_in(candidate: str, rendered: str) -> bool:
     tail of the private IP ``10.0.0.80`` (and ``"22"`` inside ``10.0.0.22``),
     which is ordinary output of the parser's own producers in the default
     ``network`` label mode. The V5 case this rule exists for - an authored
-    ``"Load Balancer\\n10.0.0.23"`` absorbing the rendered ``private_ip`` - is
+    ``"Load Balancer\\n10.0.0.10"`` absorbing the rendered ``private_ip`` - is
     whole-token equality and still matches.
     """
     if not candidate:

@@ -2116,7 +2116,7 @@ Model schema v2 (JSON-serialisable dict; every key optional except vcns/subject)
       "vcns": [{
          "name": "Spoke-VCN-D", "cidr": "10.0.0.0/16",
          "subnets": [{"name": "sn-priv-lb", "cidr": "10.0.0.0/24", "tier": "lb", "public": false,
-                      "items": [{"icon": "load_balancer", "label": "Load Balancer\\n10.0.0.23",
+                      "items": [{"icon": "load_balancer", "label": "Load Balancer\\n10.0.0.10",
                                  "address": "lb", "metadata": {"ocid": "..."}, "tooltip": "..."}]}],
          "services": [{"icon": "logging", "label": "Logging", "address": "logs", "regional": true}],
          "services_label": "OCI Services",

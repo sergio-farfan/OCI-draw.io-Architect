@@ -75,17 +75,17 @@ class ReferenceMigrationTests(ExamplesPathMixin, unittest.TestCase):
         """
         lb = self.items()["lb"]
         self.assertEqual(lb["label"], "Load Balancer")
-        self.assertEqual(lb["metadata"]["private_ip"], "10.0.0.23")
+        self.assertEqual(lb["metadata"]["private_ip"], "10.0.0.10")
         d = quiet(ol.build_diagram, self.model())
-        self.assertEqual(caption_of(d, "lb"), "Load Balancer\n10.0.0.23\nHTTPS/443")
+        self.assertEqual(caption_of(d, "lb"), "Load Balancer\n10.0.0.10\nHTTPS/443")
 
     def test_an_item_whose_ip_is_not_the_last_authored_line_keeps_its_caption(self):
         """V5's dedupe rule: the metadata is provenance, the caption is unchanged."""
         vm = self.items()["app-vm"]
-        self.assertEqual(vm["label"], "App VM\n10.0.1.251\n16 OCPU / 96 GB")
-        self.assertEqual(vm["metadata"]["private_ip"], "10.0.1.251")
+        self.assertEqual(vm["label"], "App VM\n10.0.1.20\n4 OCPU / 32 GB")
+        self.assertEqual(vm["metadata"]["private_ip"], "10.0.1.20")
         d = quiet(ol.build_diagram, self.model())
-        self.assertEqual(caption_of(d, "app-vm"), "App VM\n10.0.1.251\n16 OCPU / 96 GB")
+        self.assertEqual(caption_of(d, "app-vm"), "App VM\n10.0.1.20\n4 OCPU / 32 GB")
 
     def test_the_database_and_the_load_balancer_carry_ports(self):
         self.assertEqual(self.items()["adb"]["metadata"]["ports"], "1522")

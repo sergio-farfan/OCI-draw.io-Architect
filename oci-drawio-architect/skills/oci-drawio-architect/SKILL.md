@@ -69,8 +69,8 @@ MODEL = {
      "name": "Spoke-VCN-D", "cidr": "10.0.0.0/16", "compartment": "Network",
      "groups": [{"type": "tier", "label": "Application Tier", "subnets": ["sn-priv-app"], "key": "tier-app"}],
      "subnets": [{"name": "sn-priv-lb", "cidr": "10.0.0.0/24", "tier": "lb", "public": False,
-                  "items": [{"icon": "load_balancer", "label": "Load Balancer\n10.0.0.23",
-                             "address": "lb", "metadata": {"ocid": "...", "private_ip": "10.0.0.23",
+                  "items": [{"icon": "load_balancer", "label": "Load Balancer\n10.0.0.10",
+                             "address": "lb", "metadata": {"ocid": "...", "private_ip": "10.0.0.10",
                              "public_ip": "203.0.113.10", "fqdn": "lb.sub.oraclevcn.com",
                              "ports": "HTTPS/443", "compartment": "app-prod",
                              "availability_domain": "Uocm:PHX-AD-1", "fault_domain": "FAULT-DOMAIN-2",
@@ -197,7 +197,7 @@ with layers off; `--purpose security --layers auto` is what actually produces a 
 private_ip, port_protocol]`; `detailed` = `[display_name, private_ip, ad_fd, compartment]`.
 `label_fields` overrides the preset outright; an unknown field name raises `ValueError`. A field
 with no value is skipped silently, and a field whose text already occurs in the caption rendered so
-far is skipped too (V5) - a hand-written `"Load Balancer\n10.0.0.23"` caption still renders as
+far is skipped too (V5) - a hand-written `"Load Balancer\n10.0.0.10"` caption still renders as
 written in every mode. The exact 1.4.0 caption of a **parsed** model comes back with
 `label_mode="minimal", label_fields=["display_name", "shape"]` (`shape` is a field of its own).
 

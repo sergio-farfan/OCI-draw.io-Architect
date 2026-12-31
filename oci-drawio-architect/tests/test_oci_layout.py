@@ -815,7 +815,7 @@ class ExamplesTests(unittest.TestCase):
                           if i["icon"] in ("nsg", "security_list", "route_table")], [])
         self.assertEqual({a: i["nsgs"] for a, i in items.items() if i.get("nsgs")},
                          {"lb": ["nsg-priv-lb"], "app-vm": ["nsg-priv-app"],
-                          "worker-vm": ["nsg-priv-workers"], "adb": ["nsg-priv-data (21 rules)"]})
+                          "worker-vm": ["nsg-priv-workers"], "adb": ["nsg-priv-data (6 rules)"]})
         d = quiet(ol.build_diagram, MODEL)
         self.assertEqual(sorted(c for c, e in d._cells.items() if e.get("badge")),
                          ["adb-nsg", "app-vm-nsg", "lb-nsg", "worker-vm-nsg"])

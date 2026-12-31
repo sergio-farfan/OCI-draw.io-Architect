@@ -324,8 +324,8 @@ class RenderCaptionTests(unittest.TestCase):
 
     def test_an_authored_multi_line_label_is_kept_verbatim_and_never_duplicated(self):
         """V5: the renderer never discards an authored caption."""
-        item = {"label": "Load Balancer\n10.0.0.23", "metadata": {"private_ip": "10.0.0.23"}}
-        self.assertEqual(self.render(item=item), "Load Balancer\n10.0.0.23")
+        item = {"label": "Load Balancer\n10.0.0.10", "metadata": {"private_ip": "10.0.0.10"}}
+        self.assertEqual(self.render(item=item), "Load Balancer\n10.0.0.10")
 
     def test_the_dedupe_matches_whole_tokens_not_substrings(self):
         """V5 skips a value already rendered, not one that merely ends another."""
